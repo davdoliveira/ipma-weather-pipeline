@@ -1,0 +1,126 @@
+{
+ "owner": "IPMA",
+ "country": "PT",
+ "data": [
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "CBR",
+   "globalIdLocal": 1060100,
+   "idConcelho": 1,
+   "latitude": "40.2200",
+   "idDistrito": 6,
+   "local": "Arganil",
+   "longitude": "-8.0500"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "CBR",
+   "globalIdLocal": 1060300,
+   "idConcelho": 1,
+   "latitude": "40.2081",
+   "idDistrito": 6,
+   "local": "Coimbra",
+   "longitude": "-8.4194"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "CBR",
+   "globalIdLocal": 1060500,
+   "idConcelho": 1,
+   "latitude": "40.1512",
+   "idDistrito": 6,
+   "local": "Figueira da Foz",
+   "longitude": "-8.8558"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "CBR",
+   "globalIdLocal": 1060522,
+   "idConcelho": 1,
+   "latitude": "40.1523",
+   "idDistrito": 6,
+   "local": "Praia da Figueira da Foz",
+   "longitude": "-8.8719"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "CBR",
+   "globalIdLocal": 1060900,
+   "idConcelho": 1,
+   "latitude": "40.2700",
+   "idDistrito": 6,
+   "local": "Penacova",
+   "longitude": "-8.2800"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "LSB",
+   "globalIdLocal": 1110600,
+   "idConcelho": 1,
+   "latitude": "38.7569",
+   "idDistrito": 11,
+   "local": "Lisboa",
+   "longitude": "-9.1536"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "LSB",
+   "globalIdLocal": 1110100,
+   "idConcelho": 1,
+   "latitude": "38.6979",
+   "idDistrito": 11,
+   "local": "Cascais",
+   "longitude": "-9.4215"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "FAR",
+   "globalIdLocal": 1080500,
+   "idConcelho": 1,
+   "latitude": "37.0194",
+   "idDistrito": 8,
+   "local": "Faro",
+   "longitude": "-7.9322"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "FAR",
+   "globalIdLocal": 1081600,
+   "idConcelho": 1,
+   "latitude": "37.1264",
+   "idDistrito": 8,
+   "local": "Tavira",
+   "longitude": "-7.6500"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "MCH",
+   "globalIdLocal": 2310300,
+   "idConcelho": 1,
+   "latitude": "32.6669",
+   "idDistrito": 31,
+   "local": "Funchal",
+   "longitude": "-16.9241"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "MCH",
+   "globalIdLocal": 2310400,
+   "idConcelho": 1,
+   "latitude": "32.8000",
+   "idDistrito": 31,
+   "local": "Santana",
+   "longitude": "-16.8800"
+  },
+  {
+   "idRegiao": 1,
+   "idAreaAviso": "AOR",
+   "globalIdLocal": 3420300,
+   "idConcelho": 1,
+   "latitude": "37.7412",
+   "idDistrito": 42,
+   "local": "Ponta Delgada",
+   "longitude": "-25.6756"
+  }
+ ]
+}

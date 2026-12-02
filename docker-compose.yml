@@ -1,0 +1,13 @@
+# Recolhe os dados do IPMA e constrói o armazém:   docker compose up --build
+# Ver os dados:   docker compose run --rm pipeline query "select * from main_marts.fact_forecast_daily limit 10"
+name: ipma-pipeline
+
+services:
+  pipeline:
+    build: .
+    environment:
+      # Locais a recolher, separados por vírgulas (nomes como na lista do IPMA)
+      IPMA_CITIES: "Coimbra,Lisboa,Porto,Faro,Braga"
+    volumes:
+      # A base DuckDB fica na pasta ./data do teu PC e sobrevive entre execuções
+      - ./data:/data

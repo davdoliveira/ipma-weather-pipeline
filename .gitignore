@@ -1,0 +1,14 @@
+# Dados e artefactos gerados
+data/*.duckdb
+data/*.duckdb.wal
+dbt_project/target/
+dbt_project/logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Segredos (esta pipeline não usa nenhum, mas fica protegido)
+.env

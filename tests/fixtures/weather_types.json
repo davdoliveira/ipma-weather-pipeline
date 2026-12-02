@@ -1,0 +1,32 @@
+{
+ "owner": "IPMA",
+ "country": "PT",
+ "data": [
+  {
+   "descIdWeatherTypeEN": "No information",
+   "descIdWeatherTypePT": "Sem informação",
+   "idWeatherType": 0
+  },
+  {
+   "descIdWeatherTypeEN": "Clear sky",
+   "descIdWeatherTypePT": "Céu limpo",
+   "idWeatherType": 1
+  },
+  {
+   "descIdWeatherTypeEN": "Partly cloudy",
+   "descIdWeatherTypePT": "Céu pouco nublado",
+   "idWeatherType": 2
+  },
+  {
+   "descIdWeatherTypeEN": "Cloudy",
+   "descIdWeatherTypePT": "Céu muito nublado ou encoberto",
+   "idWeatherType": 4
+  },
+  {
+   "descIdWeatherTypeEN": "Light rain",
+   "descIdWeatherTypePT": "Chuva fraca",
+   "idWeatherType": 6
+  }
+ ],
+ "dataUpdate": "2026-12-02T08:00:00"
+}

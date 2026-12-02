@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: dim_location
+    description: Locais do IPMA (concelhos, vilas, praias). Uma linha por `location_id`.
+    columns:
+      - name: location_id
+        data_tests: [unique, not_null]
+      - name: location_name
+        data_tests: [not_null]
+
+  - name: dim_weather_type
+    description: Tipos de tempo do IPMA com descrição em português e inglês.
+    columns:
+      - name: weather_type_id
+        data_tests: [unique, not_null]
+
+  - name: dim_date
+    description: Calendário. Uma linha por dia.
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]
+
+  - name: fact_forecast_daily
+    description: >
+      Previsão diária. Grain: local x dia previsto x instantâneo da previsão (`data_update`).
+      `horizon_days` é a antecedência da previsão em dias.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [location_id, forecast_date, data_update]
+    columns:
+      - name: location_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_location')
+                field: location_id
+      - name: forecast_date
+        data_tests: [not_null]
+      - name: data_update
+        data_tests: [not_null]
+      - name: date_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: weather_type_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_weather_type')
+                field: weather_type_id

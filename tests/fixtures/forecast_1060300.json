@@ -1,0 +1,63 @@
+{
+ "owner": "IPMA",
+ "country": "PT",
+ "globalIdLocal": 1060300,
+ "dataUpdate": "2026-12-02T09:31:02",
+ "data": [
+  {
+   "precipProb": "0.0",
+   "tMin": "8.1",
+   "tMax": "17.3",
+   "predWindDir": "NW",
+   "idWeatherType": 1,
+   "classWindSpeed": 2,
+   "longitude": "-8.4194",
+   "forecastDate": "2026-12-02",
+   "latitude": "40.2081"
+  },
+  {
+   "precipProb": "35.0",
+   "tMin": "9.4",
+   "tMax": "15.0",
+   "predWindDir": "NW",
+   "idWeatherType": 4,
+   "classWindSpeed": 2,
+   "longitude": "-8.4194",
+   "forecastDate": "2026-12-03",
+   "latitude": "40.2081"
+  },
+  {
+   "precipProb": "80.0",
+   "tMin": "10.2",
+   "tMax": "13.8",
+   "predWindDir": "NW",
+   "idWeatherType": 6,
+   "classWindSpeed": 3,
+   "longitude": "-8.4194",
+   "forecastDate": "2026-12-04",
+   "latitude": "40.2081"
+  },
+  {
+   "precipProb": "-99.0",
+   "tMin": "9.0",
+   "tMax": "14.1",
+   "predWindDir": "NW",
+   "idWeatherType": 2,
+   "classWindSpeed": 1,
+   "longitude": "-8.4194",
+   "forecastDate": "2026-12-05",
+   "latitude": "40.2081"
+  },
+  {
+   "precipProb": "10.0",
+   "tMin": "7.5",
+   "tMax": "16.0",
+   "predWindDir": "NW",
+   "idWeatherType": 1,
+   "classWindSpeed": 1,
+   "longitude": "-8.4194",
+   "forecastDate": "2026-12-06",
+   "latitude": "40.2081"
+  }
+ ]
+}

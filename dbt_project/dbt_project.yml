@@ -1,0 +1,17 @@
+name: ipma
+version: "0.1.0"
+config-version: 2
+profile: ipma
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+models:
+  ipma:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts

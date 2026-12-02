@@ -1,0 +1,9 @@
+# O caminho vem da variável IPMA_DUCKDB_PATH; por omissão usa ../data/ipma.duckdb
+# (corre o dbt a partir da pasta dbt_project/).
+ipma:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('IPMA_DUCKDB_PATH', '../data/ipma.duckdb') }}"
+      threads: 1
