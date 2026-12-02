@@ -113,3 +113,22 @@ def test_new_snapshot_adds_history(db, tmp_path, make_client):
         where location_id = 1060300 and forecast_date = date '2026-12-04' order by data_update
     """)
     assert horizons == [(2,), (1,)]  # a mesma data prevista, vista com 2 dias e com 1 dia de antecedência
+
+
+def test_rebuilding_from_archive_gives_same_facts(db, tmp_path, make_client):
+    """O arquivo em ficheiros é a fonte de verdade: apagar a base e reconstruí-la dá o mesmo resultado."""
+    from ipma_pipeline import archive
+
+    arquivo = tmp_path / "raw"
+    conn = connect(str(tmp_path / "descartavel.duckdb"))
+    client, _ = make_client()
+    run_ingest(conn, client, ["Coimbra", "Lisboa"], pause=0, now=datetime(2026, 12, 2, 9, 40), archive_dir=str(arquivo))
+    run_ingest(conn, client, ["Coimbra", "Lisboa"], pause=0, now=datetime(2026, 12, 2, 19, 40), archive_dir=str(arquivo))
+    conn.close()
+
+    nova = connect(db)
+    archive.load(nova, arquivo)
+    nova.close()
+
+    assert dbt_build(db, tmp_path)
+    assert query(db, "select count(*) from main_marts.fact_forecast_daily") == [(10,)]  # 2 recolhas, mesma previsão

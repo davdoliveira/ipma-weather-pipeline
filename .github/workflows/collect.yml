@@ -1,0 +1,67 @@
+name: Collect
+
+# Recolhe a previsão do IPMA e guarda o resultado no próprio repositório (data/raw/*.jsonl).
+# O IPMA atualiza a previsão várias vezes por dia; correr 2x por dia apanha as atualizações.
+# Se a previsão não mudou, o dbt elimina a duplicação na reconstrução da base.
+on:
+  schedule:
+    - cron: "30 7 * * *"    # 07:30 UTC
+    - cron: "30 19 * * *"   # 19:30 UTC
+  workflow_dispatch:        # permite correr à mão: separador Actions > Collect > Run workflow
+
+permissions:
+  contents: write           # necessário para guardar os snapshots no repositório
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+env:
+  IPMA_CITIES: "Coimbra,Lisboa,Porto,Faro"
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # A base DuckDB aqui é descartável; o que fica é o arquivo em data/raw.
+      # Mesmo que a ingestão falhe num local, os restantes são guardados (e o job falha no fim).
+      - name: Recolher
+        id: ingest
+        continue-on-error: true
+        run: python -m ipma_pipeline ingest --db "$RUNNER_TEMP/scratch.duckdb" --archive-dir data/raw
+
+      - name: Guardar snapshot no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw
+          if git diff --cached --quiet; then
+            echo "Sem alterações para guardar."
+            exit 0
+          fi
+          git commit -m "data: snapshot $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
+
+      # Verifica o arquivo inteiro: reconstrói a base e corre os testes de qualidade do dbt.
+      # Se o IPMA mudar o formato, falha aqui, mas os dados crus já ficaram guardados.
+      - name: Validar dados (reconstruir + dbt)
+        run: |
+          python -m ipma_pipeline load --db "$RUNNER_TEMP/check.duckdb" --archive-dir data/raw
+          python -m ipma_pipeline transform --db "$RUNNER_TEMP/check.duckdb"
+
+      - name: Falhar se a recolha teve erros
+        if: steps.ingest.outcome == 'failure'
+        run: |
+          echo "A recolha falhou para pelo menos um local (ver o passo 'Recolher')."
+          exit 1

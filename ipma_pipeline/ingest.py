@@ -16,6 +16,7 @@ from datetime import datetime, timezone
 
 import duckdb
 
+from . import archive
 from .client import (
     LOCATIONS_PATH,
     WEATHER_TYPES_PATH,
@@ -88,14 +89,25 @@ def run_ingest(
     cities: list[str],
     pause: float = 0.2,
     now: datetime | None = None,
+    archive_dir: str | None = None,
 ) -> IngestSummary:
-    """Recolhe locais, tipos de tempo e a previsão diária das `cities` indicadas."""
+    """Recolhe locais, tipos de tempo e a previsão diária das `cities` indicadas.
+
+    Cada resposta é guardada na base (`raw`) e, se `archive_dir` for indicado, também no arquivo
+    em ficheiros (ver `archive.py`), que é o que permite reconstruir a base mais tarde.
+    """
     summary = IngestSummary()
-    stamp = now or datetime.now(timezone.utc)
+    # sem microssegundos, para que a base e o arquivo (que guarda segundos) coincidam
+    stamp = (now or datetime.now(timezone.utc)).replace(tzinfo=None, microsecond=0)
+
+    def record(source: str, key: str, payload: str) -> None:
+        land(con, source, key, payload, stamp)
+        if archive_dir:
+            archive.append(archive_dir, source, key, payload, stamp)
 
     locations = client.fetch(LOCATIONS_PATH)
-    land(con, "locations", LOCATIONS_PATH, locations, stamp)
-    land(con, "weather_types", WEATHER_TYPES_PATH, client.fetch(WEATHER_TYPES_PATH), stamp)
+    record("locations", LOCATIONS_PATH, locations)
+    record("weather_types", WEATHER_TYPES_PATH, client.fetch(WEATHER_TYPES_PATH))
     summary.landed += 2
 
     found, summary.not_found = resolve_cities(locations, cities)
@@ -105,7 +117,7 @@ def run_ingest(
     for global_id, name in found:
         path = forecast_daily_path(global_id)
         try:
-            land(con, "forecast_daily", path, client.fetch(path), stamp)
+            record("forecast_daily", path, client.fetch(path))
             summary.landed += 1
             log.info("Previsão guardada: %s (%d)", name, global_id)
         except Exception as exc:  # um local a falhar não deve parar os outros

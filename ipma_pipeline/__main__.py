@@ -1,5 +1,6 @@
 """Uso:
-    python -m ipma_pipeline ingest              # só recolhe dados para a camada raw
+    python -m ipma_pipeline ingest              # recolhe dados para a camada raw (e para o arquivo)
+    python -m ipma_pipeline load                # reconstrói a camada raw a partir do arquivo
     python -m ipma_pipeline transform           # só corre o dbt (modelos + testes)
     python -m ipma_pipeline run                 # ingest + transform
     python -m ipma_pipeline query "select ..."  # consulta SQL de leitura
@@ -14,10 +15,11 @@ import sys
 
 import duckdb
 
+from . import archive
 from .client import IpmaClient
 from .ingest import connect, run_ingest
 
-DEFAULT_CITIES = "Coimbra,Lisboa,Porto,Faro,Braga"
+DEFAULT_CITIES = "Coimbra,Lisboa,Porto,Faro"
 
 
 def _add_common(p: argparse.ArgumentParser) -> None:
@@ -30,10 +32,22 @@ def _add_cities(p: argparse.ArgumentParser) -> None:
                    help="Nomes de locais separados por vírgulas (env IPMA_CITIES)")
 
 
-def do_ingest(db: str, cities_arg: str) -> bool:
+def _add_archive(p: argparse.ArgumentParser, default: str | None) -> None:
+    p.add_argument("--archive-dir", default=os.environ.get("IPMA_ARCHIVE_DIR", default),
+                   help="Pasta do arquivo .jsonl (env IPMA_ARCHIVE_DIR)")
+
+
+def do_load(db: str, archive_dir: str) -> None:
+    con = connect(db)
+    added = archive.load(con, archive_dir)
+    con.close()
+    logging.info("Arquivo carregado: %d respostas novas na camada raw", added)
+
+
+def do_ingest(db: str, cities_arg: str, archive_dir: str | None = None) -> bool:
     cities = [c.strip() for c in cities_arg.split(",") if c.strip()]
     con = connect(db)
-    summary = run_ingest(con, IpmaClient(), cities)
+    summary = run_ingest(con, IpmaClient(), cities, archive_dir=archive_dir)
     con.close()
     logging.info("Ingestão: %d respostas guardadas, %d falhas, %d locais não encontrados",
                  summary.landed, len(summary.failed), len(summary.not_found))
@@ -57,13 +71,18 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="ipma_pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    for name, help_text in [("ingest", "Recolhe dados do IPMA para a camada raw"),
+    for name, help_text in [("ingest", "Recolhe dados do IPMA para a camada raw (e para o arquivo, se indicado)"),
                             ("transform", "Corre o dbt: modelos e testes de qualidade"),
                             ("run", "ingest + transform")]:
         p = sub.add_parser(name, help=help_text)
         _add_common(p)
         if name != "transform":
             _add_cities(p)
+            _add_archive(p, default=None)
+
+    ld = sub.add_parser("load", help="Reconstrói a camada raw a partir do arquivo .jsonl")
+    _add_common(ld)
+    _add_archive(ld, default="data/raw")
 
     q = sub.add_parser("query", help="Executa uma consulta SQL (só leitura) e mostra o resultado")
     _add_common(q)
@@ -75,10 +94,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "query":
         do_query(args.db, args.sql)
         return 0
+    if args.command == "load":
+        do_load(args.db, args.archive_dir)
+        return 0
 
     ok = True
     if args.command in ("ingest", "run"):
-        ok = do_ingest(args.db, args.cities)
+        ok = do_ingest(args.db, args.cities, args.archive_dir)
     if args.command in ("transform", "run"):
         from .transform import dbt_build
         # mesmo que haja falhas parciais na ingestão, transforma o que chegou

@@ -7,7 +7,9 @@ services:
     build: .
     environment:
       # Locais a recolher, separados por vírgulas (nomes como na lista do IPMA)
-      IPMA_CITIES: "Coimbra,Lisboa,Porto,Faro,Braga"
+      IPMA_CITIES: "Coimbra,Lisboa,Porto,Faro"
+      # Cada recolha fica também em ./data/raw (o mesmo arquivo que o workflow agendado usa)
+      IPMA_ARCHIVE_DIR: /data/raw
     volumes:
       # A base DuckDB fica na pasta ./data do teu PC e sobrevive entre execuções
       - ./data:/data
