@@ -1,0 +1,72 @@
+[
+ {
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -7.821,
+    37.033
+   ]
+  },
+  "type": "Feature",
+  "properties": {
+   "idEstacao": 1210881,
+   "localEstacao": "Olhão, EPPO"
+  }
+ },
+ {
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -7.62050375,
+    37.12166968
+   ]
+  },
+  "type": "Feature",
+  "properties": {
+   "idEstacao": 1210883,
+   "localEstacao": "Tavira"
+  }
+ },
+ {
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -8.05417,
+    39.21536
+   ]
+  },
+  "type": "Feature",
+  "properties": {
+   "idEstacao": 6210817,
+   "localEstacao": "Ponte de Sôr / Aeródromo"
+  }
+ },
+ {
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -8.43,
+    40.2
+   ]
+  },
+  "type": "Feature",
+  "properties": {
+   "idEstacao": 9000001,
+   "localEstacao": "Coimbra (fixture)"
+  }
+ },
+ {
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -9.15,
+    38.77
+   ]
+  },
+  "type": "Feature",
+  "properties": {
+   "idEstacao": 9000002,
+   "localEstacao": "Lisboa (fixture)"
+  }
+ }
+]

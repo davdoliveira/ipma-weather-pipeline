@@ -43,9 +43,9 @@ def test_run_ingest_lands_raw_payloads(con, make_client):
 
     summary = run_ingest(con, client, ["Coimbra", "Lisboa"], pause=0, now=NOW)
 
-    assert summary.landed == 4 and not summary.failed and not summary.not_found
+    assert summary.landed == 6 and not summary.failed and not summary.not_found
     rows = dict(con.execute("select source, count(*) from raw.ipma_payloads group by source").fetchall())
-    assert rows == {"locations": 1, "weather_types": 1, "forecast_daily": 2}
+    assert rows == {"locations": 1, "weather_types": 1, "stations": 1, "observations": 1, "forecast_daily": 2}
 
 
 def test_run_ingest_keeps_original_json_untouched(con, make_client):

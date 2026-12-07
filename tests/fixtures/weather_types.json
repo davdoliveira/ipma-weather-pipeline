@@ -3,29 +3,34 @@
  "country": "PT",
  "data": [
   {
-   "descIdWeatherTypeEN": "No information",
-   "descIdWeatherTypePT": "Sem informação",
-   "idWeatherType": 0
+   "descWeatherTypeEN": "--",
+   "descWeatherTypePT": "---",
+   "idWeatherType": -99
   },
   {
-   "descIdWeatherTypeEN": "Clear sky",
-   "descIdWeatherTypePT": "Céu limpo",
-   "idWeatherType": 1
+   "idWeatherType": 0,
+   "descWeatherTypeEN": "No information",
+   "descWeatherTypePT": "Sem informação"
   },
   {
-   "descIdWeatherTypeEN": "Partly cloudy",
-   "descIdWeatherTypePT": "Céu pouco nublado",
-   "idWeatherType": 2
+   "idWeatherType": 1,
+   "descWeatherTypeEN": "Clear sky",
+   "descWeatherTypePT": "Céu limpo"
   },
   {
-   "descIdWeatherTypeEN": "Cloudy",
-   "descIdWeatherTypePT": "Céu muito nublado ou encoberto",
-   "idWeatherType": 4
+   "idWeatherType": 2,
+   "descWeatherTypeEN": "Partly cloudy",
+   "descWeatherTypePT": "Céu pouco nublado"
   },
   {
-   "descIdWeatherTypeEN": "Light rain",
-   "descIdWeatherTypePT": "Chuva fraca",
-   "idWeatherType": 6
+   "idWeatherType": 4,
+   "descWeatherTypeEN": "Cloudy",
+   "descWeatherTypePT": "Céu muito nublado ou encoberto"
+  },
+  {
+   "idWeatherType": 6,
+   "descWeatherTypeEN": "Light rain",
+   "descWeatherTypePT": "Chuva fraca"
   }
  ],
  "dataUpdate": "2026-12-02T08:00:00"

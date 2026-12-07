@@ -17,7 +17,7 @@ from pathlib import Path
 import duckdb
 
 # Dados de referência: basta guardá-los uma vez por dia (mudam raramente).
-REFERENCE_SOURCES = {"locations", "weather_types"}
+REFERENCE_SOURCES = {"locations", "weather_types", "stations"}
 
 
 def _day_file(archive_dir: str | Path, fetched_at: datetime) -> Path:

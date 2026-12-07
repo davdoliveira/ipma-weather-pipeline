@@ -5,7 +5,7 @@
  "dataUpdate": "2026-12-02T09:31:02",
  "data": [
   {
-   "precipProb": "0.0",
+   "precipitaProb": "0.0",
    "tMin": "11.0",
    "tMax": "19.5",
    "predWindDir": "NW",
@@ -16,7 +16,7 @@
    "latitude": "38.7660"
   },
   {
-   "precipProb": "20.0",
+   "precipitaProb": "20.0",
    "tMin": "12.1",
    "tMax": "18.0",
    "predWindDir": "NW",
@@ -27,7 +27,7 @@
    "latitude": "38.7660"
   },
   {
-   "precipProb": "60.0",
+   "precipitaProb": "60.0",
    "tMin": "12.5",
    "tMax": "16.9",
    "predWindDir": "NW",
@@ -38,7 +38,7 @@
    "latitude": "38.7660"
   },
   {
-   "precipProb": "5.0",
+   "precipitaProb": "5.0",
    "tMin": "10.8",
    "tMax": "17.2",
    "predWindDir": "NW",
@@ -49,7 +49,7 @@
    "latitude": "38.7660"
   },
   {
-   "precipProb": "0.0",
+   "precipitaProb": "0.0",
    "tMin": "9.9",
    "tMax": "18.4",
    "predWindDir": "NW",

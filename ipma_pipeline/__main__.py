@@ -44,10 +44,10 @@ def do_load(db: str, archive_dir: str) -> None:
     logging.info("Arquivo carregado: %d respostas novas na camada raw", added)
 
 
-def do_ingest(db: str, cities_arg: str, archive_dir: str | None = None) -> bool:
+def do_ingest(db: str, cities_arg: str, archive_dir: str | None = None, stations_per_city: int = 3) -> bool:
     cities = [c.strip() for c in cities_arg.split(",") if c.strip()]
     con = connect(db)
-    summary = run_ingest(con, IpmaClient(), cities, archive_dir=archive_dir)
+    summary = run_ingest(con, IpmaClient(), cities, archive_dir=archive_dir, stations_per_city=stations_per_city)
     con.close()
     logging.info("Ingestão: %d respostas guardadas, %d falhas, %d locais não encontrados",
                  summary.landed, len(summary.failed), len(summary.not_found))
@@ -79,6 +79,8 @@ def main(argv: list[str] | None = None) -> int:
         if name != "transform":
             _add_cities(p)
             _add_archive(p, default=None)
+            p.add_argument("--stations-per-city", type=int, default=3,
+                           help="Estações meteorológicas a guardar por cidade (as mais próximas)")
 
     ld = sub.add_parser("load", help="Reconstrói a camada raw a partir do arquivo .jsonl")
     _add_common(ld)
@@ -100,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
 
     ok = True
     if args.command in ("ingest", "run"):
-        ok = do_ingest(args.db, args.cities, args.archive_dir)
+        ok = do_ingest(args.db, args.cities, args.archive_dir, args.stations_per_city)
     if args.command in ("transform", "run"):
         from .transform import dbt_build
         # mesmo que haja falhas parciais na ingestão, transforma o que chegou

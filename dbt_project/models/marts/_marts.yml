@@ -53,3 +53,52 @@ models:
               arguments:
                 to: ref('dim_weather_type')
                 field: weather_type_id
+
+  - name: dim_station
+    description: Estações meteorológicas do IPMA.
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]
+
+  - name: fact_observation_hourly
+    description: >
+      Observações horárias das estações escolhidas (as mais próximas das cidades recolhidas).
+      Grain: estação x hora (hora em UTC). Valores em falta (-99) são NULL.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [station_id, observed_at]
+    columns:
+      - name: station_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_station')
+                field: station_id
+              config:
+                severity: warn
+      - name: observed_at
+        data_tests: [not_null]
+
+  - name: bridge_location_station
+    description: Estação de observação mais próxima de cada local (se estiver dentro da distância máxima).
+    columns:
+      - name: location_id
+        data_tests: [unique, not_null]
+      - name: station_id
+        data_tests: [not_null]
+
+  - name: fact_forecast_error
+    description: >
+      Previsão vs. observado. Grain: local x dia previsto x instantâneo da previsão, só para dias completos.
+      `t_max_error` = máxima prevista - máxima observada.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [location_id, forecast_date, data_update]
+    columns:
+      - name: location_id
+        data_tests: [not_null]
+      - name: t_max_error
+        data_tests: [not_null]

@@ -3,6 +3,10 @@ version: "0.1.0"
 config-version: 2
 profile: ipma
 
+vars:
+  max_station_distance_km: 30   # estação mais distante que isto não serve para comparar com a previsão
+  min_readings_per_day: 20      # leituras horárias mínimas para considerar o dia completo
+
 model-paths: ["models"]
 macro-paths: ["macros"]
 test-paths: ["tests"]

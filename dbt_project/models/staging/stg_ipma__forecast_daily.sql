@@ -24,7 +24,8 @@ typed as (
         try_cast(json_extract_string(payload, '$.dataUpdate') as timestamp) as data_update,
         {{ missing_to_null("json_extract_string(item, '$.tMin')") }}         as t_min,
         {{ missing_to_null("json_extract_string(item, '$.tMax')") }}         as t_max,
-        {{ missing_to_null("json_extract_string(item, '$.precipProb')") }}   as precip_prob_pct,
+        -- o campo real chama-se "precipitaProb" (confirmado em dados reais); "precipProb" fica como alternativa
+        {{ missing_to_null("coalesce(json_extract_string(item, '$.precipitaProb'), json_extract_string(item, '$.precipProb'))") }} as precip_prob_pct,
         json_extract_string(item, '$.predWindDir')                           as wind_direction,
         try_cast(json_extract_string(item, '$.classWindSpeed') as integer)  as wind_class,
         try_cast(json_extract_string(item, '$.idWeatherType') as integer)   as weather_type_id,

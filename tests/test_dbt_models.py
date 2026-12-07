@@ -132,3 +132,61 @@ def test_rebuilding_from_archive_gives_same_facts(db, tmp_path, make_client):
 
     assert dbt_build(db, tmp_path)
     assert query(db, "select count(*) from main_marts.fact_forecast_daily") == [(10,)]  # 2 recolhas, mesma previsão
+
+
+def test_real_ipma_snapshot_builds_and_has_no_empty_measure(db, tmp_path):
+    """Dados reais da API (recolhidos pelo workflow): garante que o SQL corresponde ao formato verdadeiro."""
+    from ipma_pipeline import archive
+
+    con = connect(db)
+    archive.load(con, FIXTURES / "real")
+    con.close()
+
+    assert dbt_build(db, tmp_path)   # inclui assert_no_measure_entirely_null
+
+    [(linhas, com_precip)] = query(db, "select count(*), count(precip_prob_pct) from main_marts.fact_forecast_daily")
+    assert linhas == 20               # 4 cidades x 5 dias
+    assert com_precip > 0             # regressão: o campo real é "precipitaProb"
+    assert query(db, "select count(*) from main_marts.dim_location where location_id = 1060300") == [(1,)]
+
+
+def test_forecast_error_compares_forecast_with_nearest_station(db, tmp_path, make_client):
+    from ipma_pipeline import archive
+
+    conn = connect(db)
+    client, _ = make_client()
+    run_ingest(conn, client, ["Coimbra", "Lisboa"], pause=0, now=datetime(2026, 12, 2, 23, 40),
+               stations_per_city=1)
+    conn.close()
+
+    assert dbt_build(db, tmp_path)
+
+    # cada cidade fica ligada à sua estação (a mais próxima com dados)
+    assert query(db, "select location_id, station_id from main_marts.bridge_location_station "
+                     "where location_id in (1060300, 1110600) order by 1") == [(1060300, 9000001), (1110600, 9000002)]
+
+    # -99 nas observações vira NULL (a estação 1210881 não foi guardada com stations_per_city=1)
+    assert query(db, "select count(*) from main_marts.fact_observation_hourly where station_id = 1210881") == [(0,)]
+
+    # Coimbra: dia 2026-12-02 completo (24 leituras): prevista 17.3, observada 16.1.
+    # Lisboa: só 10 leituras nesse dia -> dia incompleto, fica de fora.
+    rows = query(db, """
+        select location_id, station_id, forecast_date, horizon_days,
+               t_max_forecast, t_max_observed, round(t_max_error, 1), round(t_min_error, 1)
+        from main_marts.fact_forecast_error
+    """)
+    assert rows == [(1060300, 9000001, date(2026, 12, 2), 0, 17.3, 16.1, 1.2, 2.3)]
+
+
+def test_missing_observation_values_become_null(db, tmp_path, make_client):
+    conn = connect(db)
+    client, _ = make_client()
+    run_ingest(conn, client, ["Faro", "Coimbra"], pause=0, now=datetime(2026, 12, 2, 23, 40), stations_per_city=1)
+    conn.close()
+    assert dbt_build(db, tmp_path)
+
+    [(total, sem_valor)] = query(db, """
+        select count(*), count(*) filter (where temperature_c is null)
+        from main_marts.fact_observation_hourly where station_id = 1210881
+    """)
+    assert total == 36 and sem_valor > 0   # temperatura -99 nas horas múltiplas de 5

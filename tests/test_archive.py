@@ -49,7 +49,7 @@ def test_ingest_with_archive_dir_writes_files(tmp_path, con, make_client):
     run_ingest(con, client, ["Coimbra", "Lisboa"], pause=0, now=DIA1, archive_dir=str(tmp_path))
 
     fontes = [r["source"] for r in linhas(tmp_path / "2026-12-02.jsonl")]
-    assert sorted(fontes) == ["forecast_daily", "forecast_daily", "locations", "weather_types"]
+    assert sorted(fontes) == ["forecast_daily", "forecast_daily", "locations", "observations", "stations", "weather_types"]
 
 
 def test_load_rebuilds_raw_from_archive_and_is_idempotent(tmp_path, make_client):
@@ -61,11 +61,11 @@ def test_load_rebuilds_raw_from_archive_and_is_idempotent(tmp_path, make_client)
     origem.close()
 
     novo = connect(str(tmp_path / "novo.duckdb"))
-    assert archive.load(novo, arq) == 8          # 2 dias x (locais + tipos + 2 previsões)
+    assert archive.load(novo, arq) == 12         # 2 dias x (locais, tipos, estações, observações, 2 previsões)
     assert archive.load(novo, arq) == 0          # repetir não duplica
     total = novo.execute("select count(*) from raw.ipma_payloads").fetchone()[0]
     novo.close()
-    assert total == 8
+    assert total == 12
 
 
 def test_load_does_not_duplicate_what_ingest_already_wrote_to_the_same_db(tmp_path, con, make_client):

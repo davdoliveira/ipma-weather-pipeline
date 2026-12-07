@@ -32,6 +32,10 @@ class FakeSession:
             return (FIXTURES / "locations.json").read_text(encoding="utf-8")
         if url.endswith("weather-type-classe.json"):
             return (FIXTURES / "weather_types.json").read_text(encoding="utf-8")
+        if url.endswith("/stations.json"):
+            return (FIXTURES / "stations.json").read_text(encoding="utf-8")
+        if url.endswith("/observations.json"):
+            return (FIXTURES / "observations.json").read_text(encoding="utf-8")
         gid = url.rsplit("/", 1)[-1].removesuffix(".json")
         return (FIXTURES / f"forecast_{gid}.json").read_text(encoding="utf-8")
 

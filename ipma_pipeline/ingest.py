@@ -17,8 +17,11 @@ from datetime import datetime, timezone
 import duckdb
 
 from . import archive
+from .observations import city_coordinates, filter_observations, select_stations
 from .client import (
     LOCATIONS_PATH,
+    OBSERVATIONS_PATH,
+    STATIONS_PATH,
     WEATHER_TYPES_PATH,
     IpmaClient,
     forecast_daily_path,
@@ -90,6 +93,7 @@ def run_ingest(
     pause: float = 0.2,
     now: datetime | None = None,
     archive_dir: str | None = None,
+    stations_per_city: int = 3,
 ) -> IngestSummary:
     """Recolhe locais, tipos de tempo e a previsão diária das `cities` indicadas.
 
@@ -113,6 +117,21 @@ def run_ingest(
     found, summary.not_found = resolve_cities(locations, cities)
     for name in summary.not_found:
         log.warning("Local não encontrado na lista do IPMA: %s", name)
+
+    # Observações das estações mais próximas das cidades (a API só devolve as últimas 24 horas)
+    try:
+        stations = client.fetch(STATIONS_PATH)
+        record("stations", STATIONS_PATH, stations)
+        chosen = select_stations(
+            stations, city_coordinates(locations, [gid for gid, _ in found]), stations_per_city
+        )
+        observations = filter_observations(client.fetch(OBSERVATIONS_PATH), chosen)
+        record("observations", OBSERVATIONS_PATH, observations)
+        summary.landed += 2
+        log.info("Observações guardadas para %d estações", len(chosen))
+    except Exception as exc:  # observações a falhar não devem impedir as previsões
+        log.error("Falhou a recolha de observações: %s", exc)
+        summary.failed.append("observações")
 
     for global_id, name in found:
         path = forecast_daily_path(global_id)

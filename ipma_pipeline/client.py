@@ -16,6 +16,8 @@ import requests
 BASE_URL = "https://api.ipma.pt/open-data"
 LOCATIONS_PATH = "distrits-islands.json"
 WEATHER_TYPES_PATH = "weather-type-classe.json"
+STATIONS_PATH = "observation/meteorology/stations/stations.json"
+OBSERVATIONS_PATH = "observation/meteorology/stations/observations.json"
 
 log = logging.getLogger(__name__)
 

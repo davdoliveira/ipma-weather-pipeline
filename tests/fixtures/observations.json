@@ -1,0 +1,1748 @@
+{
+ "2026-12-01T12:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.2,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T13:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 16.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.3,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T14:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 16.1,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.4,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T15:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.9,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T16:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.2,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.6,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T17:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.7,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T18:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 11.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T19:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.4,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.9,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T20:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 9.4,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T21:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 8.6,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.1,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T22:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 8.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.2,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-01T23:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 7.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.3,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T00:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 7.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T01:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 6.6,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.1,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T02:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 6.2,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.2,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T03:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 6.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.3,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T04:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 5.9,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.4,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T05:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 5.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T06:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 5.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.6,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T07:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 7.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.7,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T08:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 9.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T09:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 12.9,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T10:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.9,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T11:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.1,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T12:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T13:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 16.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T14:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 16.1,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T15:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.9,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T16:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 15.2,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T17:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T18:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 11.8,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T19:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.4,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T20:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 9.4,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": -99.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": -99.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T21:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 8.6,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T22:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 8.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ },
+ "2026-12-02T23:00": {
+  "9000001": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 7.5,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "9000002": null,
+  "1210881": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 14.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 70.0,
+   "pressao": 1028.0
+  },
+  "1210883": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 13.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  },
+  "6210817": {
+   "intensidadeVentoKM": 7.6,
+   "temperatura": 10.0,
+   "radiacao": -99.0,
+   "idDireccVento": 1,
+   "precAcumulada": 0.0,
+   "intensidadeVento": 2.1,
+   "humidade": 80.0,
+   "pressao": 1028.0
+  }
+ }
+}
